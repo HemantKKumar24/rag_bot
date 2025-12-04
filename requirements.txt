@@ -1,0 +1,17 @@
+langchain
+langchain-core
+langchain-community
+
+chromadb
+docling
+pypdf
+
+sentence-transformers
+
+llama-cpp-python
+
+mysql-connector-python
+
+python-dotenv
+
+
